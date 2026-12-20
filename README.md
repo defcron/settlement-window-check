@@ -23,3 +23,7 @@ Open http://127.0.0.1:8765/ for the browser interface. Records are processed loc
 Provide a JSON array of records with a unique string `id`, `type` of `payment` or `refund`, currency CAD, USD, EUR or GBP, a positive decimal string `amount` with up to two decimal places, and a UTC `at` timestamp with seconds. Refunds require the original payment's `paymentId`. Include payments preceding the window when they have refunds in the window.
 
 The start is inclusive and the end exclusive. Equal timestamps process payments before refunds. Amounts are exact within the supported two-decimal currencies. The tool does not fetch bank data, convert currencies or establish that a payment actually settled.
+
+## Optional review
+
+For a C$300 review of up to three sanitized exports, a discrepancy report and one follow-up check, email [jeremy@jeremycarter.ca](mailto:jeremy@jeremycarter.ca). Confirm scope and timing before work begins. Do not send account credentials or personal payment details.
