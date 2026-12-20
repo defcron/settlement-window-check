@@ -1,0 +1,5 @@
+[
+  {"id":"p1","type":"payment","currency":"CAD","amount":"125.50","at":"2026-12-20T10:00:00Z"},
+  {"id":"r1","type":"refund","paymentId":"p1","currency":"CAD","amount":"25.25","at":"2026-12-20T12:00:00Z"},
+  {"id":"p2","type":"payment","currency":"USD","amount":"42.00","at":"2026-12-20T13:00:00Z"}
+]
